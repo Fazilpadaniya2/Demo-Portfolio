@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fazil’s Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+    <!--adding style sheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="color.css">
+  </head>
+  <body>
+
+    <!-- this will hold the logo andn navigation-->
+    <header class="main-header" id="container">
+      <!-- this logo made using canva, which is also link to home page -->
+      <a id="logo" href="first_page.html" >
+        <img src="images/fazil_logo_3.svg" alt="" >
+      </a>
+
+      <!--  Navigation built with an unordered list -->
+      <nav id="navigation">
+        <ul id="navigation-list">
+          <li><a hrsef="first_page.html">Home</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <!-- link to another page  -->
+          <li><a href="another_page.html" title="This leads you to another page.">
+    Go to the other page
+  </a></li>
+        </ul>
+      </nav>
+     
+    </header>
+<main>
+  
+  <section id="hero" class="row">
+    <!-- Left column -->
+    <div class="col-1-2 hero-left">
+      <p class="greet" ><span>HELLO!</span></p>
+
+      <!-- Name with an underline made using css -->
+      <h1 class="my-name">
+        I’m Fazil <br>
+        a product designer.
+      </h1>
+
+    
+      <p class="into">I’m a freelance product designer based in Canada, BC.</p>
+      <p class="intro">I’m very passionate about the work that I do.</p>
+
+      <!--  -->
+      
+        <a class="btn" href="#portfolio" title="See my selected works">See My Works</a>
+      
+    </div>
+
+    <!-- Right column: portrait framed in rounded arch (shape done with CSS) -->
+    <div class="col-1-2 hero-right">
+      <figure class="portrait-arch"> 
+        <a href="https://github.com/Fazilpadaniya2" title="Fazil's Github Account">
+        <img src="images/fazil.png" alt="" >
+        </a>
+      </figure>
+    </div>
+
+    <!-- Clear floated columns  -->
+    <div class="clearfix"></div>
+  </section>
+
+   <!-- <section id="intro-text">
+    <p>
+      As a designer, I believe that every project is an opportunity to create something meaningful. 
+      My journey has been shaped by curiosity and the desire to blend creativity with usability.
+    </p>
+
+    <p>
+      Beyond design, I enjoy collaborating with people from different backgrounds, 
+      learning from new challenges, and constantly improving my craft to stay adaptable in a fast-changing world.
+    </p>
+  </section> -->
+
+ <section id="details">
+  <div id="education">
+    <h1>Education</h1>
+    <ul>
+      <li>Undergraduate Diploma in Computing Science, Thompson Rivers University (GPA ~3.85/4.3)</li>
+      <li>High School – Somaiya Vidyavihar, India</li>
+    </ul>
+  </div>
+
+  <div id="skills">
+    <h1>Skills</h1>
+
+    
+    <div class="skill-group">
+      <h2>Web Development</h2>
+      <ul class="skill-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript (ES6+)</li>
+        <li>React (Vite + Tailwind)</li>
+        <li>TypeScript</li>
+        <li>Node.js</li>
+        <li>Express.js</li>
+        <li>PostgreSQL</li>
+        <li>Supabase</li>
+        <li>REST APIs</li>
+        <li>JWT Authentication</li>
+        <li>Docker</li>
+        <li>Git & GitHub</li>
+      </ul>
+
+     
+    </div>
+
+  </div>
+
+  <!-- SOFT SKILLS -->
+  <div id="softSkill">
+    <div class="skill-group">
+      <h2>Leadership</h2>
+      <p>
+        President & Co-Founder — TRUSU Bioinformatics Club:  
+        Led club formation, organized campus events (Crack the Codon, AI Bioinformatics Workshop), secured grants, coordinated speakers, and built cross-department collaborations.
+      </p>
+      <p>
+        Co-Founder — Trusu Marketing Club:  
+        Guided members through client outreach, project execution, and web development work.
+      </p>
+      <p>
+        Event Organizer — handled logistics for sports events (table tennis, volleyball, throwball, chess).
+      </p>
+    </div>
+
+    <div class="skill-group" id="OtherSkills">
+      <h2>Other Skills</h2>
+      <p>
+        Strong communication, teamwork, problem-solving, creative thinking, adaptability, and ability to learn quickly under pressure.
+      </p>
+      <p>
+        Experience working on full-stack projects like:
+      </p>
+      <ul>
+        <li><strong>FinEd</strong> — Duolingo-style finance learning app</li>
+        <li><strong>Catch the Fish</strong> — full-stack weather + fish-tracking app</li>
+        <li><strong>GalaxSight</strong> — NASA imagery exploration tool</li>
+        <li><strong>BirthdayWish</strong> — digital greeting card generator</li>
+        <li><strong>n8n Automation</strong> workflows</li>
+        <li><strong>Resilient Futures</strong> TRU research website</li>
+      </ul>
+    </div>
+  </div>
+
+
+</section>
+
+<section id="strengths" class="career-section">
+  <div class="section-header">
+    <p class="eyebrow">Strengths & Abilities</p>
+    <h2>Professional Identity (Self-Reflection)</h2>
+    <p>
+      I see myself as a developer who learns fast, builds iteratively, and communicates clearly—a combination that helps teams
+      ship reliable software.
+    </p>
+    <p>
+      My strengths lie in turning unclear requirements into working systems and helping teams collaborate more effectively.
+    </p>
+  </div>
+
+  <div class="info-card highlight-card">
+    <h3>Career Goals</h3>
+    <ul>
+      <li><strong>Short-term:</strong> Secure a software development co-op focused on full-stack, cloud, or DevOps.</li>
+      <li><strong>Medium-term:</strong> Grow into a backend/DevOps engineer with strong automation and systems knowledge.</li>
+      <li><strong>Long-term:</strong> Contribute to impact-driven tech, especially in education, research, or sustainability.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="career-opportunities" class="career-section">
+  <div class="section-header">
+    <p class="eyebrow">Career Opportunities</p>
+    <h2>Potential Career Paths in Computing / Software Development</h2>
+    <p>Overview of career paths, labour market insights, and key trends within the BC and Canadian tech sectors.</p>
+  </div>
+
+  <div class="card-grid path-grid">
+    <article class="info-card">
+      <h3>Full-Stack Developer</h3>
+      <p>Build web apps, cloud products, and SaaS experiences end to end.</p>
+    </article>
+    <article class="info-card">
+      <h3>Backend Developer</h3>
+      <p>Design APIs, own databases, and shape cloud infrastructure.</p>
+    </article>
+    <article class="info-card">
+      <h3>DevOps / Cloud Engineer</h3>
+      <p>Automate CI/CD pipelines, monitor reliability, and scale services.</p>
+    </article>
+    <article class="info-card">
+      <h3>Data Engineer / Analyst</h3>
+      <p>Build pipelines, write SQL, and deliver dashboards—aligned with my Supabase/PostgreSQL experience.</p>
+    </article>
+    <article class="info-card">
+      <h3>QA Automation / Test Engineer</h3>
+      <p>Leverage n8n workflows and debugging experience to ship resilient releases.</p>
+    </article>
+  </div>
+
+  <div class="info-card market-insights">
+    <h3>Labour Market Insights (Canada / BC Tech Sector)</h3>
+    <ul>
+      <li>Software developer roles remain one of the top in-demand occupations across BC and Canada.</li>
+      <li>
+        Increasing demand for:
+        <ul>
+          <li>Cloud services (AWS, GCP, Azure)</li>
+          <li>Automation and DevOps skills</li>
+          <li>Data-driven decision-making</li>
+          <li>AI-assisted development workflows</li>
+        </ul>
+      </li>
+      <li>Co-op positions emphasize practical experience, teamwork, and the ability to learn new tools quickly—my resume aligns well with this.</li>
+    </ul>
+  </div>
+
+  <div class="info-card trend-highlights">
+    <h3>Current Industry Trends</h3>
+    <ul>
+      <li>Cloud & DevOps roles are growing 20–25% year over year.</li>
+      <li>JavaScript ecosystem skills (React, Node, TypeScript) remain the most requested for early-career roles.</li>
+      <li>AI and automation tools are embedded into developer workflows across industries.</li>
+      <li>Cybersecurity and backend reliability are more important as digital transformation accelerates.</li>
+      <li>Projects with measurable impact—accessibility, sustainability, education—are increasingly valued by employers.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="career-action-plan" class="career-section">
+  <div class="section-header">
+    <p class="eyebrow">Career Action Plan</p>
+    <h2>How I will gain experience and secure employment.</h2>
+    <p>Focused on building relevant experience while executing strategies that lead directly to interviews and offers.</p>
+  </div>
+
+  <div class="card-grid action-plan-grid">
+    <article class="info-card">
+      <h3>How I Will Gain Relevant Experience</h3>
+      <ul>
+        <li>Continue building personal and team projects (FinEd, NASA project, automations) to strengthen full-stack and backend skills.</li>
+        <li>Seek research assistant roles to grow technical communication and system-maintenance skills.</li>
+        <li>
+          Take courses and certifications in:
+          <ul>
+            <li>Cloud (AWS SAA)</li>
+            <li>DevOps fundamentals</li>
+            <li>Advanced PostgreSQL or backend architecture</li>
+          </ul>
+        </li>
+        <li>Participate in hackathons, club-led workshops, and open-source contributions.</li>
+      </ul>
+    </article>
+
+    <article class="info-card">
+      <h3>Strategies to Secure Employment</h3>
+      <ul>
+        <li>
+          Tailor resume and cover letters using workshop techniques:
+          <ul>
+            <li>Match keywords</li>
+            <li>Add accomplishments, not duties</li>
+            <li>Highlight metrics wherever possible</li>
+          </ul>
+        </li>
+        <li>
+          Actively network via:
+          <ul>
+            <li>LinkedIn (messaging employees, attending virtual meetups)</li>
+            <li>TRUSU career networking events</li>
+            <li>Tech club collaborations</li>
+          </ul>
+        </li>
+        <li>
+          Target roles aligned with my skills:
+          <ul>
+            <li>Software Developer Co-op</li>
+            <li>Backend Developer Intern</li>
+            <li>DevOps Intern</li>
+          </ul>
+        </li>
+        <li>
+          Prepare for interviews using:
+          <ul>
+            <li>Behavioral stories (STAR/SOAR)</li>
+            <li>Technical practice (React fundamentals, SQL, backend flows)</li>
+          </ul>
+        </li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+</main>
+    <!-- Main content will go here later -->
+
+  </body>
+</html>

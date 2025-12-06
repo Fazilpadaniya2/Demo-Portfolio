@@ -1,0 +1,186 @@
+:root {
+  --primary: #6f66ff;
+  --primary-dark: #4b42d9;
+  --accent: #ff7eba;
+  --teal: #63e0ff;
+  --text-strong: #1f1b3f;
+  --text-muted: #5f5976;
+  --border-soft: rgba(110, 106, 164, 0.2);
+  --border-strong: rgba(110, 106, 164, 0.35);
+  --card-bg: #fdfbff;
+  --card-soft: #f4f1ff;
+  --focus-outline: rgba(111, 102, 255, 0.65);
+}
+
+/* Page background */
+body {
+  background-color: #ebe8ff;
+  background-image: radial-gradient(circle at 5% 12%, rgba(255, 213, 239, 0.65) 0%, transparent 45%),
+    radial-gradient(circle at 80% 20%, rgba(131, 226, 255, 0.5) 0%, transparent 40%),
+    linear-gradient(180deg, #f8f7ff 0%, #ebe8ff 45%, #f8f3ff 100%);
+  color: var(--text-strong);
+}
+
+a:focus-visible {
+  outline-color: var(--focus-outline);
+}
+
+/* Header colors */
+#container {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: var(--border-soft);
+}
+
+/* Nav colors */
+#navigation-list > li > a {
+  color: var(--text-muted);
+}
+
+#navigation-list > li > a:hover,
+#navigation-list > li > a:focus-visible {
+  color: var(--primary);
+}
+
+#navigation-list > li > a::after {
+  background: linear-gradient(120deg, rgba(111, 102, 255, 0.35), rgba(255, 126, 187, 0.35));
+}
+
+#navigation-list > li:first-child > a {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* Hero section colors */
+#hero {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(246, 244, 255, 0.96) 45%, rgba(237, 246, 255, 0.96) 100%);
+  border-color: var(--border-soft);
+  color: var(--text-strong);
+}
+
+.greet {
+  color: #fff;
+  background: linear-gradient(120deg, var(--primary), var(--accent));
+}
+
+.my-name {
+  color: var(--text-strong);
+}
+
+.my-name::after {
+  background: linear-gradient(90deg, var(--accent), var(--teal));
+}
+
+.intro,
+.into {
+  color: var(--text-muted);
+}
+
+.btn {
+  color: #fff;
+  background-image: linear-gradient(120deg, var(--primary), var(--accent));
+}
+
+.btn::after {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.portrait-arch {
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.95), rgba(245, 240, 255, 0.95));
+  border-color: var(--border-strong);
+}
+
+/* DETAILS SECTION COLORS */
+#details {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: var(--border-soft);
+}
+
+#details > div {
+  background: rgba(255, 255, 255, 0.96);
+  border-color: rgba(112, 102, 255, 0.18);
+  color: var(--text-muted);
+}
+
+#details h1,
+#details h2 {
+  color: var(--text-strong);
+}
+
+#details p,
+#details li {
+  color: var(--text-muted);
+}
+
+.skill-group {
+  background: rgba(248, 246, 255, 0.9);
+  border-color: rgba(112, 102, 255, 0.35);
+}
+
+.skill-list li {
+  background: linear-gradient(130deg, rgba(111, 102, 255, 0.15), rgba(98, 228, 255, 0.15));
+  color: var(--text-strong);
+  border-color: rgba(111, 102, 255, 0.25);
+}
+
+#education ul li::before,
+#softSkill ul li::before {
+  background: linear-gradient(120deg, var(--accent), var(--primary));
+}
+
+/* Career sections */
+.career-section {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: var(--border-soft);
+  color: var(--text-muted);
+}
+
+.section-header h2 {
+  color: var(--text-strong);
+}
+
+.section-header p {
+  color: var(--text-muted);
+}
+
+.eyebrow {
+  color: var(--primary);
+}
+
+.info-card {
+  background: var(--card-bg);
+  border-color: rgba(112, 102, 255, 0.16);
+  color: var(--text-muted);
+}
+
+.info-card h3 {
+  color: var(--text-strong);
+}
+
+.highlight-card {
+  border-left-color: var(--primary);
+  background: linear-gradient(130deg, var(--card-bg), var(--card-soft));
+}
+
+.market-insights,
+.trend-highlights {
+  background: rgba(255, 255, 255, 0.98);
+}
+
+.market-insights li,
+.trend-highlights li {
+  color: var(--text-muted);
+}
+
+.tag-list li {
+  background: rgba(111, 102, 255, 0.1);
+  color: var(--text-strong);
+  border-color: rgba(111, 102, 255, 0.2);
+}
+
+.stat {
+  color: var(--primary-dark);
+}
+
+.label {
+  color: var(--text-muted);
+}

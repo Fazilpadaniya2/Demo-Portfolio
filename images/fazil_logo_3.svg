@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160">
+  <defs>
+    <style>
+      .title { font-family: 'Inter', 'Poppins', 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 44px; letter-spacing: 6px; fill: #111; }
+      .subtitle { font-family: 'Georgia', 'Times New Roman', serif; font-style: italic; font-size: 28px; fill: #1a1a1a; }
+    </style>
+  </defs>
+  <!-- Wordmark centered; transparent background -->
+  <g text-anchor="middle">
+    <text class="title" x="400" y="78">FAZIL’S PORTFOLIO</text>
+    <text class="subtitle" x="400" y="126">A designer</text>
+  </g>
+</svg>
