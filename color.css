@@ -44,10 +44,21 @@ a:focus-visible {
 #navigation-list > li > a::after {
   background: linear-gradient(120deg, rgba(111, 102, 255, 0.35), rgba(255, 126, 187, 0.35));
 }
-
-#navigation-list > li:first-child > a {
+body[data-page="home"] [data-link="home"],
+body[data-page="education"] [data-link="education"],
+body[data-page="strengths"] [data-link="strengths"],
+body[data-page="opportunities"] [data-link="opportunities"],
+body[data-page="action-plan"] [data-link="action-plan"] {
   color: var(--primary);
   font-weight: 700;
+}
+
+body[data-page="home"] [data-link="home"]::after,
+body[data-page="education"] [data-link="education"]::after,
+body[data-page="strengths"] [data-link="strengths"]::after,
+body[data-page="opportunities"] [data-link="opportunities"]::after,
+body[data-page="action-plan"] [data-link="action-plan"]::after {
+  opacity: 1;
 }
 
 /* Hero section colors */
